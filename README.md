@@ -63,7 +63,7 @@ Developed a working prototype of an STM32-based solar panel monitoring system wi
 ## 📫 Connect With Me
 
 - **GitHub:** https://github.com/AlstonVinesh
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:**https://www.linkedin.com/in/alston-vinesh-a-185409312/
 
 ---
 
